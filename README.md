@@ -11,7 +11,7 @@ A Swift framework for real-time audio and video communication for iOS applicatio
 
 ## Requirements
 
-- iOS 13.0+
+- iOS 16.0+
 - Swift 5.0+
 
 ## Installation
