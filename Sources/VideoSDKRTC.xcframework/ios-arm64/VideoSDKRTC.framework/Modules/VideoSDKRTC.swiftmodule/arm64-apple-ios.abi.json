@@ -71147,7 +71147,7 @@
       "kind": "StringLiteral",
       "offset": 337,
       "length": 7,
-      "value": "\"4.0.4\""
+      "value": "\"4.0.5\""
     },
     {
       "filePath": "\/Users\/pavan\/rust\/videosdk-rtc-ios-sdk-private\/VideoSDKRTC\/Internal\/SDKConfig.swift",
