@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/VideoSDKRTC-Swift.h</key>
 		<data>
-		7cdf+S3UIaIVKIzHjfpBc2drrco=
+		VqAxO3EzrPt/aHU7WI0Gt9/742U=
 		</data>
 		<key>Headers/VideoSDKRTC-umbrella.h</key>
 		<data>
@@ -18,27 +18,27 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		fx2o7ImmC2VS2KRwFL8gr8Uz7/0=
+		guJjlFFy4wqRaf1AkeYtPUO3AHo=
 		</data>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		eCO7lqcUm0D/aR77t9br3LzEqjY=
+		a0aE5GVnRMR/+N4MXz1hpWEHk/A=
 		</data>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		bujaNogYSvqGLfDwIcdMdZdTYXk=
+		OeA0GW4CFAEP0QsTN1+OhkGu4Sc=
 		</data>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		/VDaoIQdeDGwFwLhlyyDceR9gqI=
+		APtd5aGH5UhJrHijWJERoUMEdOc=
 		</data>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		bujaNogYSvqGLfDwIcdMdZdTYXk=
+		OeA0GW4CFAEP0QsTN1+OhkGu4Sc=
 		</data>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		w2a2EgmrpmOdY2ahlQlsu27Gnx4=
+		NyxgwwPk/9JYaKiv9B29tYZN7es=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -51,7 +51,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uuEIxFLNKpLdKlBFXrpANXcyxiZDErhTPPyI0jq51GI=
+			quyNReKwx/iHQL/ufhz7R/Ai4OXnz8+75cm/AGIMZKU=
 			</data>
 		</dict>
 		<key>Headers/VideoSDKRTC-umbrella.h</key>
@@ -72,35 +72,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eC20ZeC1hfGLHmi+uKv6VC4KwsVJuasLb67zZciBu4E=
+			tbDI30kcJI1C/6nSBwVVJ2xtyJh5TTIwcTltvANw4VM=
 			</data>
 		</dict>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WVZpA72zSEImUoeFlmPVpIwfiIL14hOzxE+jsOx9vEU=
+			//5ai8H2gxf3qU342YRInnwoV9OTNRWB5RoVNHgX+sI=
 			</data>
 		</dict>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vMGCUbTYj1+Vz8fDUpt5OncAZt/pOGGKE8f0mhJlKxQ=
+			EoFTSA4cULw33ibF/LuSpJQPMoM4QkxitR+7V3plx28=
 			</data>
 		</dict>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WVZpA72zSEImUoeFlmPVpIwfiIL14hOzxE+jsOx9vEU=
+			//5ai8H2gxf3qU342YRInnwoV9OTNRWB5RoVNHgX+sI=
 			</data>
 		</dict>
 		<key>Modules/VideoSDKRTC.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hF++BQWU0LK7Duc7/+uatXBEjRiU4fa/Xm1/S0Rw9o0=
+			pMHyqsJ722DDa1VGSgI9DkK08gQAjhBwHGKe+UqxGjY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
