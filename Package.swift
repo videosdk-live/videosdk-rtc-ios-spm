@@ -11,12 +11,11 @@ let package = Package(
     products: [
         .library(
             name: "VideoSDKRTCSwift",
-            targets: ["VideoSDKRTCSwift", "VideoSDKRTC", "VideoSDKCore"]),
+            targets: ["VideoSDKRTCSwift", "VideoSDKRTC"]),
     ],
    dependencies: [],
     targets: [
         .target(name: "VideoSDKRTCSwift", dependencies: []),
-        .binaryTarget(name: "VideoSDKCore", path: "Sources/VideoSDKCore.xcframework"),
         .binaryTarget(name: "VideoSDKRTC", path: "Sources/VideoSDKRTC.xcframework"),
         .testTarget(name: "VideoSDKRTCSwiftTests", dependencies: ["VideoSDKRTCSwift"]),
     ]
